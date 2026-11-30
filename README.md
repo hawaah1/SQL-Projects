@@ -1,3 +1,53 @@
-# DERMATOLOGY CLINIC DATABASE SYSTEM PROJECT
+# SQL Projects
+### Database Design | Healthcare Informatics | Data Management
 
-Designed and implemented a comprehensive database system for a dermatology clinic which manages all aspects of clinical operations including patient records, staff information, appointment scheduling, procedure management and insurance claims processing. This project demonstrates proficiency in database design, SQL queries, data manipulation, and reporting. 
+---
+
+A collection of SQL projects focused on relational database design, data management, and healthcare-related applications.
+
+These projects demonstrate the application of database concepts to organize information, support operational workflows, and manage structured data.
+
+## Featured Project
+
+### Dermatology Clinic Database System
+
+**Project Overview**
+
+Designed and implemented a relational database system for a dermatology clinic to organize clinical and administrative operations.
+
+The system addresses several operational areas, including patient records, staff information, appointment scheduling, procedure management, and insurance claims processing.
+
+### Project Objectives
+
+- Organize patient and staff information.
+- Support appointment scheduling.
+- Manage clinical procedure records.
+- Structure insurance claims information.
+- Apply relational database concepts to healthcare operations.
+
+### Technologies
+
+- SQL
+- Relational Database Design
+- Database Management
+- SQL Queries
+
+### Concepts Demonstrated
+
+- Database structure and organization
+- Data relationships
+- Data retrieval
+- Data manipulation
+- Healthcare information management
+
+### Project Files
+
+Explore the `DERMATOLOGY CLINIC` folder for the project implementation.
+
+## Skills Demonstrated
+
+SQL | Database Design | Data Management | Healthcare Informatics
+
+---
+
+*Academic project demonstrating database design and SQL applications in a healthcare setting.*
