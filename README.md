@@ -1,7 +1,12 @@
 # SQL Projects
-### Database Design | Healthcare Informatics | Data Management
+
+![SQL](https://img.shields.io/badge/SQL-806B5A?style=flat-square&logo=postgresql&logoColor=white)
+![Database Design](https://img.shields.io/badge/Database_Design-B49A80?style=flat-square)
+![Healthcare Analytics](https://img.shields.io/badge/Healthcare_Analytics-4A382E?style=flat-square)
 
 ---
+
+## Overview
 
 A collection of SQL projects focused on relational database design, data management, and healthcare-related applications.
 
@@ -42,7 +47,7 @@ The system addresses several operational areas, including patient records, staff
 
 ### Project Files
 
-Explore the `DERMATOLOGY CLINIC` folder for the project implementation.
+Explore the `Dermatology-Clinic` folder for the project implementation.
 
 ## Skills Demonstrated
 
