@@ -52,6 +52,42 @@ clinical and administrative database entities.
   <img src="./ER%20Diagram.png" width="90%" alt="Dermatology Clinic Entity Relationship Diagram">
 </p>
 
+ion.
+## Database Implementation
+
+### 01 | Database Creation
+
+![CREATE TABLE](https://img.shields.io/badge/CREATE_TABLE-806B5A?style=flat-square)
+
+Creation of relational database tables, including 
+data types, primary keys, foreign keys, and 
+relationships between database entities.
+
+[View SQL Script](./Create-Table.sql)
+
+---
+
+### 02 | Data Population
+
+![INSERT INTO](https://img.shields.io/badge/INSERT_INTO-B49A80?style=flat-square)
+
+Population of database tables using SQL INSERT 
+statements to support database testing and analysis.
+
+[View SQL Script](./Insert-Into.sql)
+
+---
+
+### 03 | SQL Queries and Analysis
+
+![SQL Queries](https://img.shields.io/badge/SQL_Queries-4A382E?style=flat-square)
+
+Application of SQL queries to retrieve, filter, 
+aggregate, and analyze clinical and administrative 
+data within the dermatology clinic database.
+
+[View SQL Queries](./Queries.sql)
+
 ## SQL Techniques
 
 - Database creation
