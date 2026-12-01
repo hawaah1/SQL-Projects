@@ -52,14 +52,6 @@ clinical and administrative database entities.
   <img src="./ER%20Diagram.png" width="90%" alt="Dermatology Clinic Entity Relationship Diagram">
 </p>
 
-## Database Implementation
-
-| SQL Script | Description |
-|---|---|
-| [CREATE TABLE](./Create-Table.sql) | Database schema and table creation |
-| [INSERT INTO](./Insert-Into.sql) | Database population |
-| [SQL Queries](./Queries.sql) | Data retrieval and analysis |
-
 ### 01 | Database Creation
 
 ![CREATE TABLE](https://img.shields.io/badge/CREATE_TABLE-806B5A?style=flat-square)
