@@ -30,21 +30,53 @@ The database addresses the following areas:
 - Establish relationships between database entities.
 - Demonstrate SQL-based data management and retrieval.
 
-## Database Design
+## Database Structure
 
-Document the actual tables, primary keys, foreign keys, and relationships implemented in the database here.
+| Entity | Description |
+|---|---|
+| Patient | Patient information and records |
+| Staff | Healthcare and administrative personnel |
+| Appointment | Patient appointment scheduling |
+| Procedure | Clinical procedures and treatments |
+| Insurance Claim | Insurance claims information |
+| Room | Clinical room information |
+| Insurance | Patient insurance information |
+| Prescriptions | Medication and prescription records |
 
-## SQL Implementation
+## Entity Relationship Diagram
 
-Include examples of the queries used to retrieve, manipulate, and manage database information.
+The ERD illustrates the relationships between 
+clinical and administrative database entities.
 
-## Technologies
+<p align="center">
+  <img src="./ER%20Diagram.png" width="90%" alt="Dermatology Clinic Entity Relationship Diagram">
+</p>
 
-SQL | Relational Database Concepts
+## SQL Techniques
 
-## Learning Outcomes
+- Database creation
+- Table creation
+- Primary and foreign keys
+- SQL joins
+- Aggregate functions
+- Data filtering and sorting
+- Data retrieval and reporting
 
-This project demonstrates how relational database design and SQL can support the organization of healthcare information and administrative workflows.
+## Healthcare Applications
+
+This database demonstrates how relational data 
+management can support:
+
+- Patient record management
+- Appointment scheduling
+- Clinical workflow management
+- Insurance claims processing
+- Operational reporting
+
+## Skills Demonstrated
+
+SQL · Relational Database Design · Entity Relationship 
+Modeling · Healthcare Data Management · Data Analysis
 
 ## Disclaimer
 
